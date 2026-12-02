@@ -4,4 +4,3 @@ __pycache__/
 reentry.db
 exports/
 .streamlit/secrets.toml
-.env
