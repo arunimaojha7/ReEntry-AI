@@ -101,6 +101,8 @@ streamlit run app.py
 
 Then open <http://localhost:8501>.
 
+Project Demo Link: https://drive.google.com/file/d/1qTloVMa4YtL-uOLhOo_0i9nloSY9fkSu/view?usp=sharing
+
 ### Turning on AI
 
 Pick **one** of these:
