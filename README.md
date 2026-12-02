@@ -106,15 +106,8 @@ Then open <http://localhost:8501>.
 Pick **one** of these:
 
 1. **In the app:** open **Settings**, paste your Gemini API key and press **Test connection**. This lasts for the session.
-2. **Permanently (recommended):** rename `.streamlit/secrets.toml.example` to `secrets.toml` and set
-   ```toml
-   GEMINI_API_KEY = "your-key-here"
-   ```
-3. **Environment variable:** `setx GEMINI_API_KEY "your-key-here"` on Windows, or `export GEMINI_API_KEY=...` elsewhere.
 
 The default model is `gemini-2.5-flash`. If Google renames or retires it, change the **Model** field in Settings.
-
-> 🔒 Never commit `secrets.toml`. Add `.streamlit/secrets.toml` to your `.gitignore`.
 
 Without a key the app still works, using rule-based extraction and the activity catalogue.
 
